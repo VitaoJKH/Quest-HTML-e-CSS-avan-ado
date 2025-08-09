@@ -1,0 +1,72 @@
+
+@media (max-width: 785px) {
+
+    body{
+        background-image: url(../images/bg-mobile.svg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        overflow: scroll;
+    }
+
+    .header{
+        height: 50px;
+    }
+
+    .header img{
+        width: 180px;
+        padding: 0 0 10px 20px;
+        margin: 0;
+    }
+    
+    .container{
+        flex-direction: column;
+        justify-content: center;
+        padding: 0 20px;
+    }
+
+    .container .ilustration img{
+        width: 100%;
+        padding: 0;
+    }
+
+    .container .information{
+        padding: 20px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .container .information .title{
+        font-size: 30px;
+    }
+
+    .container .information .text{
+        font-size: 20px;
+        padding: 20px;
+        margin: 20px;
+    }
+
+    .container .information .button{
+        width: 200px;
+        font-size: 20px;
+        width: 150px;
+        height: 60px;
+        padding: 10px;
+    }
+
+    .footer{
+        height: 80px;
+        padding: 0 20px;
+        justify-content: center;
+    }
+
+    .footer i{
+        font-size: 20px;
+        padding: 10px;
+    }
+    
+    .footer .fab.fa-facebook-f{
+    padding:  10px 15px;
+}
+}
